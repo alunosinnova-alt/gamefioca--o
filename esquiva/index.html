@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Investimentos do Céu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>💰 Investimentos do Céu</h1>
+
+  <div id="game">
+    <div id="player"></div>
+  </div>
+
+  <div id="score">Pontos: 0</div>
+
+  <div id="pauseMessage" style="display: none; font-size: 18px; color: red;">
+    ⏸️ Jogo pausado. Pressione ESPAÇO para continuar.
+  </div>
+
+  <!-- Lojinha + Reserva (juntas) -->
+  <div id="lojinha">
+    <div class="conteudo-loja">
+      <h2>🛒 Lojinha</h2>
+      <div class="item" data-preco="3" data-acao="bonus">🎁 Bônus de +2 pontos (3 pts)</div>
+      <div class="item" data-preco="5" data-acao="protecao">🛡️ Proteção (5 pts)</div>
+      <div class="item" data-preco="4" data-acao="reserva">🏦 Reserva de Emergência (4 pts)</div>
+      <p>Pressione <strong>ESPAÇO</strong> para voltar ao jogo.</p>
+    </div>
+
+    <div id="painelReserva" class="painel-reserva" style="display: none;">
+      <h3>🏦 Reserva</h3>
+      <p id="statusReserva">Sem reserva ativa</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

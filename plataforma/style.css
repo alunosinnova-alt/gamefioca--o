@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #B3E5FC;
+  margin: 0;
+  overflow: hidden;
+}
+
+#menu, #instructions, #questionBox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  width: 300px;
+}
+
+#menu button, #instructions button, #options button {
+  margin: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  background: #0288D1;
+  color: white;
+}
+
+#instructions, #questionBox {
+  display: none;
+}
+
+canvas {
+  border: 3px solid #01579B;
+  display: block;
+  margin: 0 auto;
+  visibility: hidden;
+  background: #B3E5FC;
+}

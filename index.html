@@ -1,39 +1,90 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <title>Investimentos do Céu</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <title>Educação Financeira</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+
+            /* ====================================
+               🔽 IMAGEM DE FUNDO
+               ==================================== */
+            background-image: url('https://i.pinimg.com/736x/90/00/64/900064b27de593e06c54282aaa3e1735.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        /* 🔥 Container agora SEM FUNDO! */
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #fb95ff;
+            text-shadow: 2px 2px 4px #00000099; /* deixa mais legível sobre a foto */
+        }
+
+        .descricao {
+            margin-bottom: 40px;
+            padding: 20px;
+
+            /* 🔥 descrição também SEM fundo */
+            background: none;
+
+            border-left: 5px solid #ff8cf5;
+            border-radius: 6px;
+        }
+
+        .descricao p {
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 4px #000000aa; /* melhora leitura */
+        }
+
+        .botoes {
+            margin-top: 50px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .botoes a {
+            text-decoration: none;
+            padding: 15px 25px;
+            background: #fa6dff;
+            color: rgb(255, 255, 255);
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            text-shadow: 1px 1px 3px #00000099;
+        }
+
+        .botoes a:hover {
+            background: #ff00c8;
+        }
+    </style>
 </head>
 <body>
-  <h1>💰 Investimentos do Céu</h1>
+    <div class="container">
+        <h1>Educação Financeira</h1>
 
-  <div id="game">
-    <div id="player"></div>
-  </div>
+        <div class="descricao">
+            <p>
+                A educação financeira é fundamental para desenvolver habilidades de 
+                planejamento, controle e uso inteligente do dinheiro.
+            </p>
+        </div>
 
-  <div id="score">Pontos: 0</div>
-
-  <div id="pauseMessage" style="display: none; font-size: 18px; color: red;">
-    ⏸️ Jogo pausado. Pressione ESPAÇO para continuar.
-  </div>
-
-  <!-- Lojinha + Reserva (juntas) -->
-  <div id="lojinha">
-    <div class="conteudo-loja">
-      <h2>🛒 Lojinha</h2>
-      <div class="item" data-preco="3" data-acao="bonus">🎁 Bônus de +2 pontos (3 pts)</div>
-      <div class="item" data-preco="5" data-acao="protecao">🛡️ Proteção (5 pts)</div>
-      <div class="item" data-preco="4" data-acao="reserva">🏦 Reserva de Emergência (4 pts)</div>
-      <p>Pressione <strong>ESPAÇO</strong> para voltar ao jogo.</p>
+        <div class="botoes">
+            <a href="/esquiva">Acessar Projeto Esquiva</a>
+            <a href="/plataforma">Acessar Projeto Plataforma</a>
+        </div>
     </div>
-
-    <div id="painelReserva" class="painel-reserva" style="display: none;">
-      <h3>🏦 Reserva</h3>
-      <p id="statusReserva">Sem reserva ativa</p>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>

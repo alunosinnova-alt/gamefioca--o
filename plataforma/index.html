@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Educação Financeira</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU PRINCIPAL -->
+  <div id="menu">
+    <h2>💰 Jogo da Educação Financeira</h2>
+    <button id="startBtn">Iniciar Jogo</button>
+    <button id="howToBtn">Como Jogar</button>
+  </div>
+
+  <!-- COMO JOGAR -->
+  <div id="instructions">
+    <h3>📘 Como Jogar</h3>
+    <p>Use as setas para se mover e espaço para pular.<br>
+    Pegue os papéis e responda corretamente para ganhar pontos!</p>
+    <button id="backBtn">Voltar</button>
+  </div>
+
+  <!-- PERGUNTAS -->
+  <div id="questionBox">
+    <p id="questionText"></p>
+    <div id="options"></div>
+  </div>
+
+  <!-- CANVAS -->
+  <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+  <!-- CONFIGURAÇÃO DE IMAGENS -->
+  <div id="imageConfig" style="display:none;">
+    <img id="imgPlayer" src="https://i.pinimg.com/736x/1c/1a/e4/1c1ae48ea0478d72c9400a0cf9f0e0b0.jpg" alt="Player" />
+    <img id="imgBackground" src="https://i.pinimg.com/736x/d8/6f/3b/d86f3b873a0d5cc199c34ec869a694de.jpg" alt="Fundo" />
+    <img id="imgPaper" src="https://i.pinimg.com/736x/05/a3/3b/05a33b33600246cfc4b6e70af37ad5fe.jpg" alt="Papel" />
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
